@@ -23,3 +23,17 @@ def find_indeies(lst,tar_val):
     return {'first_index':fst_index,'last_index':lst_index}
 print(find_indeies([5, 2, 3, 5, 7, 5, 8],5))
 # Given a string, the task is to reverse the order of the words in the given string.
+s = "i love programming very much"
+
+word = ""
+result = ""
+
+for i in range(len(s)-1, -1, -1):   # go backward
+    if s[i] != " ":
+        word = s[i] + word
+    else:
+        result += word + " "
+        word = ""
+result += word
+
+print(result)
